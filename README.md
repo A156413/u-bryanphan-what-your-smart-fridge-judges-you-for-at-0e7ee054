@@ -15,3 +15,12 @@ python3 main.py
 ```
 
 The output is a single line of at most 180 characters.
+
+## Design
+
+Judged on a single line, the entry leans on three beats: the fridge
+addressing the family group chat (so the judgment is public), the
+specific "2:07 AM / fourth opening" evidence (so it feels logged, not
+generic), and the punchline that the leftovers must make the first
+move — flipping who is waiting on whom. No extra setup is printed;
+the whole scene has to land in that one message.
